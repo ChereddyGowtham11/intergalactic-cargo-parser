@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(python -c \"import flask, flask_cors; print\\('flask ok'\\)\")",
+      "Bash(python app.py)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:5000/api/health)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(curl -s http://127.0.0.1:5000/api/cargo)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f'{len\\(d\\)} records'\\); [print\\(f\\\\\"  {r['cargo_id']}: {r['weight_kg']} kg -> {r['destination']}\\\\\"\\) for r in d]\")",
+      "Bash(curl -s -i -H \"X-System-Override: true\" http://127.0.0.1:5000/api/cargo)",
+      "PowerShell(python -c \"import flask, flask_cors; print\\('ok'\\)\")",
+      "PowerShell(python backend/app.py)",
+      "Bash(curl -sf http://127.0.0.1:5000/api/health)",
+      "Bash(curl -s http://127.0.0.1:5000/api/health)",
+      "PowerShell(python backend\\\\app.py)"
+    ]
+  }
+}

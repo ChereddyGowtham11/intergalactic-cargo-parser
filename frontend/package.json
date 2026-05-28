@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "backend": "cd ../backend && python app.py",
+    "start": "concurrently -n backend,frontend -c cyan,magenta \"npm:backend\" \"npm:dev\""
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -14,6 +16,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.0.1",
     "vite": "^5.4.1"
   }
 }
